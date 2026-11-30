@@ -215,3 +215,7 @@ Pengembangan selanjutnya direncanakan mencakup integrasi frontend untuk mendukun
 ## Lisensi
 
 Project ini dibuat untuk keperluan pembelajaran dan pengembangan Project Akhir Backend Development.
+
+## Entity Relationship Diagram (ERD)
+
+![Laundry Management System ERD](docs/erd/laundry-management-erd.png)
